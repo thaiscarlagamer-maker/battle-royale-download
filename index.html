@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+<title>Battle Royale — Download</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="hero">
+  <img id="destaque" src="destaque.jpg" alt="Imagem de destaque do jogo" hidden>
+  <h1>BATTLE <span>ROYALE</span></h1>
+</header>
+<main>
+  <h2>Onde você quer jogar?</h2>
+  <p id="detectado">Detectando plataforma…</p>
+  <div class="opcoes">
+    <button type="button" data-p="windows">PC <small>Windows</small></button>
+    <button type="button" data-p="android">MOBILE <small>Android</small></button>
+  </div>
+  <section id="painel" hidden>
+    <dl>
+      <div><dt>Versão atual</dt><dd id="versao"></dd></div>
+      <div><dt>Tamanho</dt><dd id="tamanho"></dd></div>
+      <div><dt>Atualizado em</dt><dd id="data"></dd></div>
+    </dl>
+    <a id="baixar" class="botao"></a>
+    <p id="dica"></p>
+    <h3>Histórico de atualizações</h3>
+    <ul id="historico"></ul>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
